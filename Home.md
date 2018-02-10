@@ -1,1 +1,3 @@
-Welcome to the projecteuler wiki!
+Problems I'm currently solving:
+
+* [[566]]
